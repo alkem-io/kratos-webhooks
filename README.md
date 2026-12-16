@@ -1,3 +1,5 @@
+> **Archived, replaced by [alkem-io/server-go](https://github.com/alkem-io/server-go).** This repository is no longer maintained; work continues there.
+
 # Alkemio Kratos Webhooks
 
 A Go HTTP service that receives webhooks from Ory Kratos and bridges them into the Alkemio platform's notification infrastructure. Handles post-verification welcome notifications, password-change observability, and login brute-force protection.
